@@ -1,0 +1,7 @@
+train: C:\Users\Eren\Desktop\meme kanseri tespiti.v1i.yolov8\train\images
+val: C:\Users\Eren\Desktop\meme kanseri tespiti.v1i.yolov8\val\images
+test: C:\Users\Eren\Desktop\meme kanseri tespiti.v1i.yolov8\test\images
+
+nc: 3
+names: ['iyi huylu hucre', 'kotu huylu hucre', 'normal hucre']
+
